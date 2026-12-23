@@ -1018,8 +1018,12 @@
 /* ---- Projects 아래 분야 제목 --------------------------------- */
 .proj-section__title { font-size: var(--fs-body); }
 
-/* ---- 수상 · 자격 표 — 날짜 · 이름 · 주관 --------------------- */
-.rec-table { inline-size: 100%; border-collapse: collapse; }
+/* ---- 논문 · 수상 · 자격 표 — 날짜 · 이름 · 주관 --------------- */
+.rec-table { inline-size: 100%; border-collapse: collapse; table-layout: fixed; }
+/* 논문, 수상, 자격 표가 위아래로 이어진다. 칸 폭을 내용에 맡기면 표마다 세 번째 칸
+   시작점이 달라졌다(1280px에서 626, 566, 530px). 날짜와 마지막 칸 폭을 고정해 맞춘다. */
+.rec-table thead th:first-child { inline-size: 6rem; }
+.rec-table thead th:last-child { inline-size: 35%; }
 .rec-table__date {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -1043,7 +1047,9 @@
     border-block-end: var(--hairline) solid var(--border);
   }
   .rec-table tr:last-child { border-block-end: 0; }
-  .rec-table th, .rec-table td { padding: 0; border: 0; }
+  /* tbody th 는 위쪽 기본 규칙(.rec-table tbody th, 0-1-2)이 더 구체적이라 .rec-table th 로는
+     안 지워졌다. 이름 아래 밑줄과 위아래 여백이 카드 안에 남아 있었다. */
+  .rec-table tbody th, .rec-table td { padding: 0; border: 0; }
   .rec-table__date { margin-block-end: 4px; color: var(--text-faint); font-size: var(--fs-xs); }
   .rec-table tbody th { margin-block-end: 2px; }
 }

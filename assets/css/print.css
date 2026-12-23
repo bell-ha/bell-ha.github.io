@@ -127,6 +127,7 @@ main.container {
 .figure,
 .impact-grid > .impact-item,
 .exp-table tr,
+.rec-table,
 .awards li, .certs li, .education li {
   break-inside: avoid;
   page-break-inside: avoid;

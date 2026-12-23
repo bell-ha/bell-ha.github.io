@@ -7,7 +7,7 @@
 ## 구성
 
 ```
-index.html            메인 (About · Skills · Education · Experience · Awards · Projects)
+index.html            메인 (About · Skills · Education · Publications · Experience · Awards · Certifications · Projects · Research)
 resume.html           이력서. 브라우저에서 열어 [PDF 저장 / 인쇄]
 projects/<slug>/      프로젝트 상세 17개
 assets/

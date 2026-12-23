@@ -188,6 +188,12 @@ body {
   flex: 0 0 22mm;
 }
 
+/* Publications 의 세 번째 칸(저자). 폭을 고정해 두 줄의 저자 글자 시작점을 맞춘다.
+   글자 폭만큼만 두고 오른쪽에 붙이면 '공동저자'와 '제1저자'의 시작점이 어긋났다. */
+.val--end {
+  flex: 0 0 18mm;
+}
+
 /* ===== Experience group ===== */
 .group {
   position: relative;
