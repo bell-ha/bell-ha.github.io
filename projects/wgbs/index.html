@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WGBS 유전체 분석 자동화 프로그램 | Jongha Lee</title>
-<meta name="description" content="유전체 분석 절차를 GUI로 묶은 프로그램">
+<meta name="description" content="유전체 분석 절차를 GUI로 실행하는 프로그램">
 <link rel="canonical" href="https://bell-ha.github.io/projects/wgbs/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="WGBS 유전체 분석 자동화 프로그램 | Jongha Lee">
-<meta property="og:description" content="유전체 분석 절차를 GUI로 묶은 프로그램">
+<meta property="og:description" content="유전체 분석 절차를 GUI로 실행하는 프로그램">
 <meta property="og:url" content="https://bell-ha.github.io/projects/wgbs/">
 <meta property="og:image" content="https://bell-ha.github.io/assets/img/common/og.jpg">
 <meta property="og:locale" content="ko_KR">
@@ -50,7 +50,7 @@
 <header class="detail-header">
 <p class="detail-breadcrumb"><a href="../../#software">Software &amp; AI</a></p>
 <h1 class="detail-title">WGBS 유전체 분석 자동화 프로그램</h1>
-<p class="detail-oneline">유전체 분석 절차를 GUI로 묶은 프로그램</p>
+<p class="detail-oneline">유전체 분석 절차를 GUI로 실행하는 프로그램</p>
 <dl class="detail-meta">
 <dt class="meta-key">기간</dt><dd>2026.07 ~ 2026.08</dd>
 <dt class="meta-key">역할</dt><dd>연세대학교 운동생리학연구실</dd>
@@ -67,7 +67,7 @@
 </section>
 <section class="detail-section" id="background">
 <h2 class="detail-section__title">Background</h2>
-<p>WGBS 분석은 명령줄에서 단계마다 실행하는 9단계 절차였습니다.<br>정작 돌릴 사람은 프로그래밍을 하지 않는 연구자였고, 하나라도 틀리면 끝까지 가서야 알았습니다.</p>
+<p>WGBS 분석은 명령줄에서 단계마다 실행하는 9단계 절차였습니다.<br>분석을 실행하는 사람은 프로그래밍을 하지 않는 연구자였고, 한 단계라도 틀리면 마지막 단계에서야 알 수 있었습니다.</p>
 <p>그래서 9단계를 창 하나에서 순서대로 실행하는 Windows 프로그램을 만들었습니다.</p>
 </section>
 <section class="detail-section" id="architecture">
@@ -76,7 +76,7 @@
 </section>
 <section class="detail-section" id="contributions">
 <h2 class="detail-section__title">Contributions</h2>
-<div class="contrib"><h3 class="contrib__title">화면에서 단계 순서를 고정</h3><p>단계를 넘길 때 입력을 검증해, 몇 시간짜리 분석을 돌리기 전에 오류를 거릅니다.</p></div>
+<div class="contrib"><h3 class="contrib__title">화면에서 단계 순서를 고정</h3><p>단계를 넘길 때 입력을 검증해, 몇 시간짜리 분석을 실행하기 전에 오류를 거릅니다.</p></div>
 <div class="contrib"><h3 class="contrib__title">검증된 코드는 고치지 않고 감싸기</h3><p>분석 코드를 고치면 검증을 다시 해야 합니다.<br>콘솔 출력을 화면 로그로 중계하고, 긴 연산은 백그라운드 스레드로 돌립니다. 진행 막대도 로그 줄을 세어 채웁니다.</p></div>
 </section>
 <section class="detail-section" id="troubleshooting">

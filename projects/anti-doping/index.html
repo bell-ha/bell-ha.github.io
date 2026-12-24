@@ -70,11 +70,11 @@
 </header>
 <section class="detail-section" id="impact">
 <h2 class="detail-section__title">Impact</h2>
-<ul class="impact-grid"><li class="impact-item"><span class="impact-item__num impact-item__num--text">선수마다 다른 교육량</span><span class="impact-item__label"><span class="impact-item__line">예측보다 기록이 오른 선수에게 교육을 더 줌</span><span class="impact-item__line">단계마다 주당 교육 3~15개</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">근거 없는 답 차단</span><span class="impact-item__label"><span class="impact-item__line">인용이 넘겨준 문서인지 서버가 확인</span><span class="impact-item__line">위험 질문 50개로 세 차례 점검</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">금지약물 판정</span><span class="impact-item__label"><span class="impact-item__line">금지 여부는 AI가 아니라 DB가 판정</span><span class="impact-item__line">제품명으로 물어도 성분으로 찾아 판정</span></span></li></ul>
+<ul class="impact-grid"><li class="impact-item"><span class="impact-item__num impact-item__num--text">선수마다 다른 교육량</span><span class="impact-item__label"><span class="impact-item__line">예측보다 기록이 오른 선수에게 교육을 더 줌</span><span class="impact-item__line">단계마다 주당 교육 3~15개</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">근거 없는 답 차단</span><span class="impact-item__label"><span class="impact-item__line">인용이 넘겨준 문서인지 서버가 확인</span><span class="impact-item__line">위험 질문 50개로 세 차례 점검</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">금지약물 판정</span><span class="impact-item__label"><span class="impact-item__line">금지 여부는 금지약물 DB가 판정</span><span class="impact-item__line">제품명으로 물어도 성분으로 찾아 판정</span></span></li></ul>
 </section>
 <section class="detail-section" id="background">
 <h2 class="detail-section__title">Background</h2>
-<p>연세대학교 운동생리학연구실의 역도 선수 도핑 예방 프로젝트에서 교육 웹과 챗봇을 만들었습니다.<br>연구진의 경기력 예측보다 기록이 크게 오른 선수일수록 교육을 더 많이 받습니다.<br>선수는 먹는 약의 성분을 잘 모르고 규정 문서는 길고 어려워, 바로 물어볼 수 있는 챗봇을 붙였습니다.</p>
+<p>연세대학교 운동생리학연구실의 역도 선수 도핑 예방 프로젝트에서 교육 웹과 챗봇을 만들었습니다.<br>선수는 먹는 약의 성분을 잘 모르고 규정 문서는 길고 어려워, 바로 물어볼 수 있는 챗봇을 추가했습니다.</p>
 </section>
 <section class="detail-section" id="architecture">
 <h2 class="detail-section__title">Architecture</h2>
@@ -84,7 +84,7 @@
 <h2 class="detail-section__title">Contributions</h2>
 <div class="contrib"><h3 class="contrib__title">기록 변화에 따라 다른 교육량</h3><p>모든 선수에게 같은 자료를 주던 교육을 선수마다 다르게 했습니다.<br>예측보다 기록이 크게 오른 선수일수록 교육과 불시 퀴즈가 늘어납니다.</p></div>
 <div class="contrib"><h3 class="contrib__title">근거 없는 답은 내보내지 않는 챗봇</h3><p>서버가 찾은 규정 문서만 모델에 넘깁니다.<br>모델은 답과 인용을 JSON으로 돌려주고, 인용이 맞지 않으면 서버가 답을 버립니다.<br>근거 없는 부분은 'AI 추측'으로 따로 보여 줍니다.</p></div>
-<div class="contrib"><h3 class="contrib__title">금지 여부는 AI가 판정하지 않음</h3><p>금지 여부는 WADA 금지목록으로 만든 DB가 판정하고, 모델은 설명만 합니다.<br>제품명은 심평원 약가마스터로 성분을 찾고, 이름이 같은 제품도 따로 판정합니다.</p><figure class="figure figure--wide"><img class="figure__img--screen" src="../../assets/img/anti-doping/doping-ask.png" alt="질문하기 화면. &quot;타이레놀 먹어도 돼?&quot;에 모델이 제품별 성분과 기준을 설명하고, 그 아래에 금지약물 DB의 판정 카드가 따로 붙는다. 타이레놀콜드-에스정의 슈도에페드린은 기준을 넘으면 금지, 아세트아미노펜 제품은 2026 금지목록에 없음으로 표시된다." width="1582" height="1285" loading="lazy"><figcaption class="figure__caption">실제 답변 화면. 모델의 설명 아래에 금지약물 DB의 제품별 판정이 따로 붙는다.</figcaption></figure></div>
+<div class="contrib"><h3 class="contrib__title">금지약물 DB 판정</h3><p>금지 여부는 WADA 금지목록으로 만든 DB가 판정하고, 모델은 설명만 합니다.<br>제품명은 심평원 약가마스터로 성분을 찾고, 이름이 같은 제품도 따로 판정합니다.</p><figure class="figure figure--wide"><img class="figure__img--screen" src="../../assets/img/anti-doping/doping-ask.png" alt="질문하기 화면. &quot;타이레놀 먹어도 돼?&quot;에 모델이 제품별 성분과 기준을 설명하고, 그 아래에 금지약물 DB의 판정 카드가 따로 붙는다. 타이레놀콜드-에스정의 슈도에페드린은 기준을 넘으면 금지, 아세트아미노펜 제품은 2026 금지목록에 없음으로 표시된다." width="1582" height="1285" loading="lazy"><figcaption class="figure__caption">실제 답변 화면. 모델의 설명 아래에 금지약물 DB의 제품별 판정이 따로 붙는다.</figcaption></figure></div>
 </section>
 <section class="detail-section" id="troubleshooting">
 <h2 class="detail-section__title">Troubleshooting</h2>
