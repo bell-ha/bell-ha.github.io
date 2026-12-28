@@ -89,7 +89,7 @@
 <ul><li>번호판, 엠블럼, 손잡이, 주유구, 후미등, 사이드미러 부위 6종을 개별 탐지</li><li>번호판의 규격 크기를 기준으로 거리를 추정</li><li>포스터 촬영분을 학습에 더한 뒤 검출이 6배 증가</li></ul></div><figure class="figure"><img class="figure__img--screen" src="../../assets/img/wheelchair-parking/wc-detect-compare.jpg" alt="왼쪽이 공개 데이터셋만 쓴 모델, 오른쪽이 직접 촬영분을 더 학습시킨 모델. 같은 프레임에서 번호판·후미등·엠블럼을 각각 잡는다." width="1280" height="360" loading="lazy"></figure></div>
 <div class="contrib contrib-side contrib-side--wide"><div class="contrib-side__text"><h3 class="contrib__title">두 가지 센서로 정렬</h3><p>사이드미러로 시야를 맞춘 뒤, 초음파로 평행을 맞춥니다.<br>구간마다 기준 센서를 바꿉니다.</p>
 <ul><li>VISION: 사이드미러의 화면 위치와 크기를 목표 자세에 맞춤</li><li>SONAR: 측면 초음파 앞뒤 거리 차이로 차량과 평행을 맞춤</li><li>두 국면 모두 여덟 프레임 연속 허용범위 안에 들어야 다음으로 넘어감</li></ul></div><figure class="figure"><img class="figure__img--diagram figure__img--diagram-tall" src="../../assets/img/wheelchair-parking/wc-parking-9step.svg" alt="9단계 주차 시나리오. 휠체어는 좌우로 이동할 수 없어 직진·후진과 회전만으로 목표 자세에 도달한다. 단계마다 기준이 되는 센서가 사이드미러, 좌측 초음파, 카메라, IMU, 전방 초음파로 바뀐다. 4단계에서 90도가 아니라 70도로 도는 것은 90도로 돌면 차량 후면 특징점이 시야에서 사라지기 때문이다. 출차는 이 순서를 뒤집은 7단계다." width="1020" height="660" loading="lazy"></figure></div>
-<div class="contrib"><h3 class="contrib__title">하드웨어 최적화</h3><p>휠체어에 장착할 컴퓨터라는 제약에서 출발해 Jetson Nano 4GB에 탑재했습니다.<br>4 FPS에 머물던 것을 지속 15 FPS, 프레임당 추론 42 ms로 끌어올렸습니다.</p>
+<div class="contrib"><h3 class="contrib__title">하드웨어 최적화</h3><p>휠체어에 장착해야 해서 Jetson Nano 4GB를 사용했습니다.<br>4 FPS에 머물던 것을 지속 15 FPS, 프레임당 추론 42 ms로 끌어올렸습니다.</p>
 <ul><li>카메라를 30 fps로 받으면 디코딩 스레드가 코어 하나를 91% 점유해 추론이 쓸 CPU를 뺏음</li><li>카메라를 15 fps로 낮추고 화면 갱신을 10 Hz로 분리</li><li>모델 로드 중 프리징은 스왑 부족이 원인이라 스왑을 4 GB로 확장</li></ul></div>
 </section>
 <section class="detail-section" id="troubleshooting">
