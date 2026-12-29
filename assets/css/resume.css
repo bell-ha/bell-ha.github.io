@@ -194,6 +194,11 @@ body {
   flex: 0 0 18mm;
 }
 
+/* Publications 의 구분 칸(국제학술대회, 국내학술지). 두 줄의 발표처 시작점을 맞춘다. */
+.val--kind {
+  flex: 0 0 24mm;
+}
+
 /* ===== Experience group ===== */
 .group {
   position: relative;

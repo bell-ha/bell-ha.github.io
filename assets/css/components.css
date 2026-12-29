@@ -1024,6 +1024,8 @@
    시작점이 달라졌다(1280px에서 626, 566, 530px). 날짜와 마지막 칸 폭을 고정해 맞춘다. */
 .rec-table thead th:first-child { inline-size: 6rem; }
 .rec-table thead th:last-child { inline-size: 35%; }
+/* 논문 표만 칸이 넷(시기, 구분, 발표처, 저자). 바깥 두 칸은 위 규칙 그대로라 수상·자격 표와 경계가 맞는다. */
+.rec-table--pub thead th:nth-child(2) { inline-size: 8rem; }
 .rec-table__date {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
