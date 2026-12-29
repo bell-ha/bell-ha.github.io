@@ -9,12 +9,12 @@
 ```
 index.html            메인 (About · Skills · Education · Publications · Experience · Awards · Certifications · Projects · Research)
 resume.html           이력서. 브라우저에서 열어 [PDF 저장 / 인쇄]
-projects/<slug>/      프로젝트 상세 17개
+projects/<slug>/      프로젝트 상세 11개
 assets/
   css/  js/  data/
   img/common/         프로필 · og 이미지
   img/<slug>/         프로젝트별 이미지
-papers/               학사학위 논문 PDF (경로 고정 — 지원서에 인용됨)
+papers/               학사학위논문 PDF (경로 고정 — 지원서에 인용됨)
 ```
 
 ## 고치는 방법

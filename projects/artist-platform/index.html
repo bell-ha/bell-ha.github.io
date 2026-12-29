@@ -75,7 +75,7 @@
 </section>
 <section class="detail-section" id="background">
 <h2 class="detail-section__title">Background</h2>
-<p>음악 아티스트는 작업을 모아 보여줄 곳이 마땅치 않습니다.<br>코드 없이 자기 페이지를 만드는 서비스입니다. 2026.05까지 운영했습니다.</p>
+<p>음악 아티스트는 작업을 모아 보여줄 곳이 마땅치 않습니다.<br>그래서 코드 없이 자기 페이지를 만드는 서비스를 만들어 2026.05까지 운영했습니다.</p>
 <figure class="figure figure--wide"><img class="figure__img--screen" src="../../assets/img/artist-platform/seihi-t1.jpg" alt="" width="700" height="434" loading="lazy"><figcaption class="figure__caption">템플릿 1: 이력과 음원이 중심이다.</figcaption></figure>
 <figure class="figure figure--wide"><img class="figure__img--screen" src="../../assets/img/artist-platform/seihi-t2.jpg" alt="" width="700" height="434" loading="lazy"><figcaption class="figure__caption">템플릿 2: 전시 이미지가 격자로 배치된다.</figcaption></figure>
 </section>
@@ -90,7 +90,7 @@
 <section class="detail-section" id="troubleshooting">
 <h2 class="detail-section__title">Troubleshooting</h2>
 <div class="ts-item"><h3 class="ts-item__title">빈 데이터베이스에서 서버가 뜨지 않음</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">빈 DB에서 서버가 뜨지 않음<br>서버가 뜰 때마다 운영 DB의 테이블과 외래키를 고치고 있었고, 이력도 롤백도 없음</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">모델 정의와 운영 스키마가 어긋나, 운영 DB 하나만 우연히 동작. 빈 DB에서는 enum 컬럼을 문자열과 비교하는 UPDATE에서 실패</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">Alembic 도입. 자동 생성은 외래키를 지우므로, 운영 스키마를 뽑아 모델과 하나씩 대조</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">빈 DB에서 기동 확인. 운영에만 있던 <code>ON DELETE CASCADE</code> 27개를 모델에 명시. 빠졌다면 사용자 삭제가 외래키 위반으로 실패</dd></dl></div>
-<div class="ts-item"><h3 class="ts-item__title">템플릿 2만 쓰는 아티스트가 목록에 없음</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">카테고리 목록에 템플릿 2 아티스트가 노출되지 않음</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">공개 목록은 템플릿 1 테이블만, 검색 API는 둘 다 조회</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val"><code>profile.py</code> 898줄 중 약 600줄이 템플릿 1과 2의 중복. 레지스트리로 묶어 서비스 계층으로 옮기며 조회 경로도 하나로</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">라우터 271줄. 목록 누락도 함께 해결. 리팩터 전후를 pytest 86건으로 고정</dd></dl></div>
+<div class="ts-item"><h3 class="ts-item__title">템플릿 2만 쓰는 아티스트가 목록에 없음</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">카테고리 목록에 템플릿 2 아티스트가 노출되지 않음</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">공개 목록은 템플릿 1 테이블만, 검색 API는 둘 다 조회</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val"><code>profile.py</code> 898줄 중 약 600줄이 템플릿 1과 2의 중복. 레지스트리로 통합해 서비스 계층으로 옮기며 조회 경로도 하나로</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">라우터 271줄. 목록 누락도 함께 해결. 리팩터 전후를 pytest 86건으로 고정</dd></dl></div>
 </section>
 </article>
 <nav class="pager" aria-label="다른 프로젝트">

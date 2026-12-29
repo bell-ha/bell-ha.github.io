@@ -154,8 +154,7 @@
 <text class="ns" x="1260" y="990" text-anchor="middle">좌표 반복 정렬</text>
 <rect x="480" y="1066" width="160" height="66" rx="9" fill="#ffffff"/>
 <rect x="480" y="1066" width="160" height="66" rx="9" fill="rgba(251,191,36,0.18)" stroke="#d97706" stroke-width="1.6"/>
-<text class="nt" x="560" y="1094" text-anchor="middle">바퀴 · 팔</text>
-<text class="ns" x="560" y="1115" text-anchor="middle">주인은 늘 하나</text>
+<text class="nt" x="560" y="1104" text-anchor="middle">바퀴 · 팔</text>
 <text class="fl" x="60" y="1175" fill="#0f172a">범례</text>
 <rect x="130" y="1162" width="20" height="15" rx="4" fill="rgba(52,211,153,0.18)" stroke="#059669" stroke-width="1.5"/>
 <text class="ns" x="158" y="1175">직접 구현한 모듈 · 상태</text>

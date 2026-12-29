@@ -78,10 +78,10 @@
 <text x="696" y="461" font-size="12" fill="#ffffff" font-weight="700">9</text>
 <text x="720" y="460" font-size="13.5" fill="#1a1a1a" font-weight="400">경사로 사출 후 0.8 m까지 전진</text>
 <text x="720" y="476" font-size="12" fill="#8a8a8a" font-weight="400">전방 초음파</text>
-<text x="690" y="532" font-size="12.5" fill="#444" font-weight="600">4단계가 90°가 아니라 70°인 이유 —</text>
+<text x="690" y="532" font-size="12.5" fill="#444" font-weight="600">4단계에서 70°로 도는 이유</text>
 <text x="690" y="550" font-size="12.5" fill="#666" font-weight="400">90°로 돌면 차량 후면 특징점이 시야에서</text>
 <text x="690" y="568" font-size="12.5" fill="#666" font-weight="400">사라진다. 대각선으로 이동해 유지한다.</text>
 <line x1="60" y1="596" x2="960" y2="596" stroke="#dcdcdc"/>
 <text x="60" y="622" font-size="13.5" fill="#333" font-weight="400">휠체어는 좌우로 이동할 수 없다. <tspan font-weight="600">직·후진과 회전만으로</tspan> 목표 자세에 도달해야 한다.</text>
-<text x="303" y="650" font-size="14" fill="#1a1a1a" font-weight="400">Fig. 3   9단계 주차 시나리오 — 출차는 이 순서를 뒤집은 7단계다</text>
+<text x="303" y="650" font-size="14" fill="#1a1a1a" font-weight="400">Fig. 3   9단계 주차 시나리오. 출차는 이 순서를 뒤집은 7단계다</text>
 </svg>

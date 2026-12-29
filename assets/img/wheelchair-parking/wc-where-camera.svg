@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 600" width="1020" height="600" font-family="-apple-system,'Helvetica Neue',Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif">
-<rect width="1020" height="600" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 572" width="1020" height="572" font-family="-apple-system,'Helvetica Neue',Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+<rect width="1020" height="572" fill="#ffffff"/>
 <defs><clipPath id="pa"><rect x="56" y="104" width="430" height="346" rx="6"/></clipPath>
 <clipPath id="pb"><rect x="534" y="104" width="430" height="346" rx="6"/></clipPath></defs>
 <rect x="56" y="104" width="430" height="346" rx="6" fill="#fcfcfc" stroke="#e4e4e4"/>
@@ -60,7 +60,6 @@
 <text x="555" y="320" font-size="11.5" fill="#555" font-weight="400">탑재 카메라</text>
 <text x="669" y="486" font-size="14" fill="#1a1a1a" font-weight="700">(b)  V2 — 휠체어가 본다</text>
 <text x="680" y="508" font-size="12.5" fill="#666" font-weight="400">보는 쪽이 함께 움직인다</text>
-<text x="356" y="68" font-size="19" fill="#1a1a1a" font-weight="700">휠체어가 어디 있는지 어떻게 아는가</text>
+<text x="356" y="68" font-size="19" fill="#1a1a1a" font-weight="700">휠체어 위치 추정 방식</text>
 <line x1="56" y1="548" x2="964" y2="548" stroke="#dcdcdc"/>
-<text x="268" y="578" font-size="13" fill="#444" font-weight="400">카메라를 고정된 쪽에 두느냐, 움직이는 쪽에 두느냐 — 이 선택이 두 버전을 갈랐다</text>
 </svg>
