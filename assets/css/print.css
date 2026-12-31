@@ -256,6 +256,8 @@ p + p { margin-block-start: 0.85em; }
    깨지지는 않지만 실효 pt 는 같이 준다 — 이 값을 더 내리면 도판 안
    글자가 못 읽는 크기가 된다(표시 pt = 원본 font-size × 표시폭pt ÷ viewBox 폭). */
 .figure img.figure__img--diagram { max-block-size: 72mm; }
+.figure img.figure__img--diagram.figure__img--chart { max-block-size: 72mm; }
+.chart-pair { break-inside: avoid; page-break-inside: avoid; }
 
 
 

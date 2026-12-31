@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>감정 기반 TTS 보컬 합성 시스템 | Jongha Lee</title>
-<meta name="description" content="표정으로 추정한 감정을 운율에 반영하는 TTS">
+<title>STAGE | Jongha Lee</title>
+<meta name="description" content="대본을 쓰며 지은 표정으로 문장마다 감정을 정해 읽어 주는 음성 도구">
 <link rel="canonical" href="https://bell-ha.github.io/projects/emotion-tts/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="감정 기반 TTS 보컬 합성 시스템 | Jongha Lee">
-<meta property="og:description" content="표정으로 추정한 감정을 운율에 반영하는 TTS">
+<meta property="og:title" content="STAGE | Jongha Lee">
+<meta property="og:description" content="대본을 쓰며 지은 표정으로 문장마다 감정을 정해 읽어 주는 음성 도구">
 <meta property="og:url" content="https://bell-ha.github.io/projects/emotion-tts/">
 <meta property="og:image" content="https://bell-ha.github.io/assets/img/common/og.jpg">
 <meta property="og:locale" content="ko_KR">
@@ -49,40 +49,53 @@
 <article class="detail" data-category="software">
 <header class="detail-header">
 <p class="detail-breadcrumb"><a href="../../#software">Software &amp; AI</a></p>
-<h1 class="detail-title">감정 기반 TTS 보컬 합성 시스템</h1>
-<p class="detail-oneline">표정으로 추정한 감정을 운율에 반영하는 TTS</p>
+<h1 class="detail-title">STAGE (Sentence-wise Tone Adaptation Guided by Facial Expressions)</h1>
+<p class="detail-oneline">대본을 쓰며 지은 표정으로 문장마다 감정을 정해 읽어 주는 음성 도구</p>
 <dl class="detail-meta">
-<dt class="meta-key">기간</dt><dd>2025.06 ~ 2025.12</dd>
-<dt class="meta-key">역할</dt><dd>학사학위논문</dd>
+<dt class="meta-key">기간</dt><dd>2025.06 ~</dd>
 </dl>
 <ul class="detail-links">
-<li><a href="../../papers/이종하_32203482_실시간표정인식을이용한감정기반TTS보컬합성시스템연구.pdf">논문</a></li>
+<li><a href="https://github.com/bell-ha/face-emotion-tts" target="_blank" rel="noopener">GitHub</a></li>
 </ul>
 <ul class="detail-tags">
 <li class="tag">MediaPipe</li>
 <li class="tag">CNN</li>
-<li class="tag">Flask</li>
-<li class="tag">OpenAI TTS</li>
+<li class="tag">HSEmotion</li>
+<li class="tag">PSOLA</li>
 <li class="tag">edge-tts</li>
+<li class="tag">Qwen3-TTS</li>
 <li class="tag">Python</li>
 </ul>
 </header>
 <section class="detail-section" id="impact">
 <h2 class="detail-section__title">Impact</h2>
-<ul class="impact-grid impact-grid--4"><li class="impact-item"><span class="impact-item__num impact-item__num--text">표정으로 감정 태그</span><span class="impact-item__label"><span class="impact-item__line">웹캠 표정을 CNN이 감정 7종으로 분류</span><span class="impact-item__line">문장이 끝나면 감정 태그가 자동으로 붙음</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">흔들림 안정화</span><span class="impact-item__label"><span class="impact-item__line">프레임마다 바뀌는 판정을 지수이동평균으로 완화</span><span class="impact-item__line">100 ms 넘게 유지된 감정만 서버로 보냄</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">사용자가 확정</span><span class="impact-item__label"><span class="impact-item__line">자동으로 붙은 태그를 보고 고친 뒤 합성</span><span class="impact-item__line">표정 판정이 틀려도 문장 감정은 사람이 정함</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">감정별 운율</span><span class="impact-item__label"><span class="impact-item__line">논문 이후 속도, 음높이, 음량 프리셋 추가</span><span class="impact-item__line">PSOLA 후처리로 억양까지 조절</span></span></li></ul>
+<ul class="impact-grid impact-grid--4"><li class="impact-item"><span class="impact-item__num">56.3<span class="impact-item__unit">%</span></span><span class="impact-item__label"><span class="impact-item__line">표정 태그 정확도 (배우 20명, 1,040클립)</span><span class="impact-item__line">글만 보는 방법의 상한은 30.8%</span></span></li><li class="impact-item"><span class="impact-item__num">0.11<span class="impact-item__unit">초</span></span><span class="impact-item__label"><span class="impact-item__line">재생을 누른 뒤 음성이 시작되기까지</span><span class="impact-item__line">쓰는 동안 문장별로 미리 합성</span></span></li><li class="impact-item"><span class="impact-item__num">38.9<span class="impact-item__unit">%</span></span><span class="impact-item__label"><span class="impact-item__line">예비 청취 평가 판별률 (청취자 3명)</span><span class="impact-item__line">무작위로 고를 때는 16.7%</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">태그 수정</span><span class="impact-item__label"><span class="impact-item__line">표정으로 붙은 태그를 확인하고 수정</span><span class="impact-item__line">감정 강도는 슬라이더와 프리셋 3종</span></span></li></ul>
 </section>
 <section class="detail-section" id="background">
 <h2 class="detail-section__title">Background</h2>
-<p>감정 음성 합성은 보통 행복이나 슬픔 같은 태그를 미리 정해 넣습니다.<br>말하는 사람의 표정에 감정이 실시간으로 드러나는데도 쓰이지 않아, 표정으로 감정을 추정해 합성에 넘기는 시스템을 만들었습니다.</p>
+<p>오디오북이나 1인 방송의 초안 음성을 만들려면 대본의 문장마다 감정을 정해야 합니다.<br>태그를 직접 고르면 감정을 정하는 일이 대본 쓰는 흐름과 분리됩니다. 글에서 감정을 추정하면 같은 대사를 장면마다 다르게 연기하려는 의도를 반영하지 못합니다.<br>그래서 대본을 쓰며 짓는 표정을 문장 감정의 입력으로 쓰는 웹 편집기를 만들었습니다.</p>
 </section>
 <section class="detail-section" id="architecture">
 <h2 class="detail-section__title">Architecture</h2>
-<figure class="figure figure--wide"><img class="figure__img--arch" src="../../assets/img/emotion-tts/tts-arch.svg" alt="감정 기반 TTS 시스템 구성도. 웹캠 표정을 MediaPipe로 검출하고 CNN이 감정 7종으로 분류한 뒤 지수이동평균과 100 ms 유지 조건으로 안정화해 합성 서버로 보낸다. 서버는 문장을 쓰는 동안 가장 오래 유지된 감정을 태그로 붙이고, 사용자가 확인한 태그의 프리셋으로 TTS를 호출해 합성 음성을 만든다." width="1500" height="640" loading="lazy"><figcaption class="figure__caption">시스템 구성</figcaption></figure>
+<figure class="figure figure--wide"><img class="figure__img--arch" src="../../assets/img/emotion-tts/stage-arch.svg" alt="STAGE 구성도. 1단계 표정 인식에서 웹캠 표정을 MediaPipe와 CNN 또는 HSEmotion이 감정 확률로 바꾸고, 안정화는 화면 표시에만 쓴다. 2단계에서 안정화 전 확률이 이벤트 버퍼에 쌓여 문장 끝 부호에서 문장 태그가 되고, 창작자가 웹 편집기에서 태그와 강도를 고친다. 3단계 음성화는 편집기 미리 듣기(edge-tts와 PSOLA)와 청취 평가용 최종 음성(Qwen3-TTS와 약한 PSOLA) 두 가지다." width="1500" height="800" loading="lazy"><figcaption class="figure__caption">시스템 구성</figcaption></figure>
 </section>
 <section class="detail-section" id="contributions">
 <h2 class="detail-section__title">Contributions</h2>
-<div class="contrib"><h3 class="contrib__title">표정에서 문장 태그까지</h3><p>FER2013으로 학습한 CNN이 48×48 흑백 얼굴을 분류하고, 안정된 감정만 Flask 서버로 보냅니다.<br>문장이 끝나면 그동안 가장 오래 유지된 감정이 태그로 붙습니다.</p></div>
-<div class="contrib"><h3 class="contrib__title">감정별 운율</h3><p>감정마다 속도, 음높이, 음량 프리셋을 두었습니다.<br>합성한 뒤에는 PSOLA 후처리로 억양까지 바꿉니다.</p></div>
+<div class="contrib"><h3 class="contrib__title">표정에서 문장 태그까지</h3><p>MediaPipe로 얼굴 영역을 추출해 CNN이 감정 6종의 확률을 계산합니다.<br>문장 끝 부호(. ! ?)를 입력하면 그 문장을 쓰는 동안 나온 확률을 합산해 감정 태그를 붙입니다.</p></div>
+<div class="contrib"><h3 class="contrib__title">창작자가 고치는 태그</h3><p>태그는 편집기에서 바로 고칠 수 있고, 표정 민감도를 바꾸면 태그가 다시 계산됩니다.<br>감정 강도는 직접 조절하거나 목소리 유지, 균형, 감정 강하게 세 가지 프리셋에서 고릅니다.</p><figure class="figure figure--wide"><img class="figure__img--screen" src="../../assets/img/emotion-tts/stage-editor.png" alt="STAGE 편집기 화면. 왼쪽은 감정 태그가 붙은 대본과 연출 미리보기, 오른쪽은 지금 표정과 이벤트 기록이다." width="1440" height="855" loading="lazy"><figcaption class="figure__caption">편집기 화면. 대본을 쓰는 동안 지은 표정이 그 문장의 감정 태그가 된다.</figcaption></figure></div>
+<div class="contrib"><h3 class="contrib__title">두 단계 음성화</h3><p>TTS로 문장을 읽힌 뒤, PSOLA로 음높이와 속도를 바꿉니다.<br>편집기에서는 edge-tts와 SSML로 바로 들려주고, 청취 평가용 최종 음성은 Qwen3-TTS에 감정 지시문을 넣어 만듭니다.<br>기본 강도에서 슬픔은 속도를 40% 늦추고 음높이 폭을 좁히며, 분노는 속도를 30% 높이고 폭을 2배로 넓힙니다.<br>최종 음성에는 슬픔과 분노에만 PSOLA를 약하게 적용합니다. Qwen3-TTS는 문장당 1~7초가 걸려 아직 편집기에는 넣지 않았습니다.</p></div>
+<div class="contrib"><h3 class="contrib__title">쓰는 동안 미리 합성</h3><p>태그가 붙는 순간 그 문장을 백그라운드에서 합성해 둡니다.<br>재생을 누르면 합성해 둔 음성을 이어서 재생하므로, 0.11~0.14초 안에 음성이 시작됩니다.<br>마지막 문장을 막 쓴 직후에는 그 문장만 새로 합성해 약 1.5초가 걸립니다.</p></div>
+</section>
+<section class="detail-section" id="results">
+<h2 class="detail-section__title">Results</h2>
+<div class="table-wrap"><table class="md-table"><thead><tr><th scope="col">측정</th><th scope="col">결과</th><th scope="col">비교 기준</th></tr></thead><tbody><tr><td>표정 태그 정확도 (배우 20명, 1,040클립)</td><td>56.3%</td><td>글만 보는 방법의 상한 30.8%</td></tr><tr><td>태그가 비는 문장</td><td>9.8%</td><td>가장 오래 나온 표정만 쓸 때 57.6%</td></tr><tr><td>예비 청취 판별률 (청취자 3명)</td><td>38.9%</td><td>무작위 16.7%</td></tr><tr><td>표정에서 청취자까지 전달률</td><td>26.9%</td><td>무작위 태그 16.2%, 모두 맞은 태그 39.7%</td></tr><tr><td>재생까지 시간</td><td>0.11~0.14초</td><td>마지막 문장 직후 약 1.5초</td></tr><tr><td>표정 인식</td><td>프레임당 6.2 ms</td><td>초당 30프레임 간격 33.3 ms</td></tr></tbody></table></div>
+<ul><li>같은 대사를 여섯 감정으로 연기한 영상에서 글 기반 추정은 늘 같은 감정을 냈고, 표정 태그는 배우 11의 여섯 연기 중 다섯 개를 맞혔습니다</li><li>틀린 태그만 고치면 감정을 모두 직접 고를 때보다 입력 시간이 8~34% 줄어듭니다 (키 입력 모델 추정)</li><li>감정별 청취 판별률은 슬픔 75%, 두려움 58%, 행복 17%, 놀람 8%</li></ul>
+<figure class="figure figure--wide"><img class="figure__img--screen" src="../../assets/img/emotion-tts/stage-face-vs-text.png" alt="같은 대사를 여섯 감정으로 연기한 배우 11의 클립에서 글 기반 추정은 모두 중립이고 표정 태그는 다섯 개를 맞혔다. 평가 클립 1,040개에서 글 기반 7.7%, 표정 태그 CNN 56.3%, HSEmotion 64.0%." width="909" height="822" loading="lazy"><figcaption class="figure__caption">같은 대사를 다른 감정으로 연기한 영상에서 글 기반 추정과 표정 태그. 점선은 글만 보는 방법의 상한(30.8%).</figcaption></figure>
+</section>
+<section class="detail-section" id="troubleshooting">
+<h2 class="detail-section__title">Troubleshooting</h2>
+<div class="ts-item"><h3 class="ts-item__title">문장 태그가 자주 비어 있음</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">가장 오래 나온 표정으로 태그를 정하면 문장의 57.6%에 태그가 붙지 않음</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">표정 모델이 중립을 지나치게 자주 출력함</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">문장 동안의 감정 확률을 합산하고 중립의 비중을 낮춤</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">태그가 비는 문장 57.6% → 9.8%, 태그 정확도 37.2% → 56.3%</dd></dl></div>
+<div class="ts-item"><h3 class="ts-item__title">화면의 표정 표시가 자주 바뀜</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">최근 프레임을 가중 평균하고 0.1초 유지 조건을 두어도, 배우 영상에서 초당 1.16회</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">프레임 단위 분류는 표정이 그대로여도 결과가 흔들림</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">새 감정의 확률이 현재보다 0.5 이상 클 때만 바꾸고, 태그는 안정화 전 확률로 계산</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">초당 0.65회로 감소. 늘어난 지연(0.12 → 0.23초)은 화면 표시에만 생김</dd></dl></div>
 </section>
 </article>
 <nav class="pager" aria-label="다른 프로젝트">

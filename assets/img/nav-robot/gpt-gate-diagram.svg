@@ -25,14 +25,14 @@
 
   <!-- 경계 -->
   <line x1="16" y1="163" x2="624" y2="163" stroke="#111" stroke-width="2" stroke-dasharray="10 8"/>
-  <text x="624" y="151" text-anchor="end" font-size="24" fill="#111" font-weight="600">GPT는 여기까지</text>
+  <text x="624" y="151" text-anchor="end" font-size="24" fill="#111" font-weight="600">GPT 처리 범위</text>
 
   <!-- 아래: 사람이 눌러야 넘어간다 -->
   <line x1="316" y1="174" x2="316" y2="236" stroke="#111" stroke-width="2.5" marker-end="url(#a)"/>
-  <text x="332" y="210" font-size="24" fill="#111">사람이 누름</text>
+  <text x="332" y="210" font-size="24" fill="#111">사용자 확인</text>
 
   <rect x="192" y="242" width="248" height="58" rx="8" fill="none" stroke="#111" stroke-width="2.5"/>
-  <text x="316" y="278" text-anchor="middle" font-size="26" fill="#111">버튼 누름</text>
+  <text x="316" y="278" text-anchor="middle" font-size="26" fill="#111">손잡이 버튼 1</text>
 
   <line x1="440" y1="271" x2="484" y2="271" stroke="#111" stroke-width="2" marker-end="url(#a)"/>
 

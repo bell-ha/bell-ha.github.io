@@ -1076,3 +1076,22 @@
   border-radius: var(--r-sm);
 }
 .figure--pair .figure__caption { grid-column: 1 / -1; }
+
+/* ---- 논문 그래프 (.figure__img--chart) --------------------------
+   논문 그래프는 원래 폭이 196pt 남짓이고 글자가 6~7pt다. 본문 폭(872px)으로
+   늘리면 4배가 넘어 그래프 글씨가 본문 글자보다 두 배 가까이 커진다.
+   폭을 440px로 묶어 그래프 글씨가 본문 글자(약 14~15px)와 비슷하게 보이게 한다.
+   같은 축을 쓰는 두 그래프는 .chart-pair 로 한 줄에 나란히 둔다. */
+.figure img.figure__img--diagram.figure__img--chart {
+  max-inline-size: min(100%, 440px);
+  max-block-size: none;
+}
+.chart-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: var(--sp-4);
+  align-items: start;
+  margin-block: var(--sp-5);
+}
+.chart-pair > .figure { margin-block: 0; }
+.chart-pair .figure img.figure__img--chart { max-inline-size: 100%; }

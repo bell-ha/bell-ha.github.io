@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>악력 재활 훈련 시스템 | Jongha Lee</title>
-<meta name="description" content="악력으로 조작하는 재활 훈련 게임">
+<meta name="description" content="로드셀로 잰 악력을 입력으로 쓰는 재활 게임 3종과 신디사이저">
 <link rel="canonical" href="https://bell-ha.github.io/projects/grip-rehab/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="악력 재활 훈련 시스템 | Jongha Lee">
-<meta property="og:description" content="악력으로 조작하는 재활 훈련 게임">
+<meta property="og:description" content="로드셀로 잰 악력을 입력으로 쓰는 재활 게임 3종과 신디사이저">
 <meta property="og:url" content="https://bell-ha.github.io/projects/grip-rehab/">
 <meta property="og:image" content="https://bell-ha.github.io/assets/img/common/og.jpg">
 <meta property="og:locale" content="ko_KR">
@@ -50,7 +50,7 @@
 <header class="detail-header">
 <p class="detail-breadcrumb"><a href="../../#robotics">Robotics &amp; Embedded</a></p>
 <h1 class="detail-title">악력 재활 훈련 시스템</h1>
-<p class="detail-oneline">악력으로 조작하는 재활 훈련 게임</p>
+<p class="detail-oneline">로드셀로 잰 악력을 입력으로 쓰는 재활 게임 3종과 신디사이저</p>
 <dl class="detail-meta">
 <dt class="meta-key">기간</dt><dd>2026.04 ~ 2026.07</dd>
 <dt class="meta-key">역할</dt><dd>2인 팀 · 하드웨어 설계와 신호처리</dd>
@@ -72,8 +72,8 @@
 </section>
 <section class="detail-section" id="background">
 <h2 class="detail-section__title">Background</h2>
-<p>악력은 생활 능력과 인지 기능의 지표로 쓰여, 꾸준한 측정과 훈련이 필요합니다.<br>하지만 기존 재활은 단순 반복이라 지루하고, 상용 장비는 비싸고 조작이 복잡합니다.</p>
-<p>저비용 부품으로 측정과 훈련, 피드백을 한 장치에 담고, 모든 조작을 악력만으로 하게 했습니다.</p>
+<p>악력은 생활 능력과 인지 기능의 지표로 쓰여, 꾸준한 측정과 훈련이 필요합니다.<br>기존 재활 훈련은 단순 반복이고, 상용 장비는 비싸고 조작이 복잡합니다.</p>
+<p>저비용 부품으로 측정과 훈련, 피드백을 한 장치에 넣고, 모든 조작을 악력만으로 하게 했습니다.</p>
 </section>
 <section class="detail-section" id="architecture">
 <h2 class="detail-section__title">Architecture</h2>
@@ -84,19 +84,19 @@
 <div class="contrib contrib-side"><div class="contrib-side__text"><h3 class="contrib__title">하드웨어 설계</h3>
 <p>로드셀은 미세한 전압 변화만 내보내, HX711이 24비트로 증폭해 읽습니다.<br>아두이노가 두 채널을 받아, 라즈베리파이로 넘깁니다.</p>
 <ul><li>로드셀 2개: 왼손과 오른손 각각 20 kg</li><li>HX711을 라이브러리 없이 bit⁠-⁠bang으로 직접 읽음</li><li>진동 모터는 HIGH/LOW 신호로만 동작</li></ul></div><figure class="figure"><img class="figure__img--photo" src="../../assets/img/grip-rehab/grip-hardware.jpg" alt="가운데에 3D 출력한 로드셀 마운트, 오른쪽 위에 아두이노 우노, 그 아래 HX711 증폭 모듈, 좌우에 진동 모터가 놓여 있다." width="994" height="766" loading="lazy"></figure></div>
-<div class="contrib contrib-side contrib-side--wide"><div class="contrib-side__text"><h3 class="contrib__title">4단 필터: 순서가 설계</h3>
-<p>스파이크 제거, 중간값, 이동평균, 데드존 순서로 걸렀습니다.</p>
-<ul><li>스파이크 제거: 직전 값보다 8 kg 이상 뛰면 직전 값으로</li><li>중간값: 윈도우 3, 산발적 이상치를 걸러냄</li><li>이동평균: 윈도우 5, 유지 구간의 미세 진동을 다듬음</li><li>데드존: 1 kg 미만은 0, 손을 뗀 상태를 확실히 구분</li></ul></div><figure class="figure figure--wide figure--video"><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/_I-ejlEAkNM" title="프로젝트 영상" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-url">영상 <a href="https://youtu.be/_I-ejlEAkNM">youtu.be/_I-ejlEAkNM</a></p></figure></div>
+<div class="contrib contrib-side contrib-side--wide"><div class="contrib-side__text"><h3 class="contrib__title">4단 필터</h3>
+<p>스파이크 제거, 중간값, 이동평균, 데드존 순서로 처리했습니다.</p>
+<ul><li>스파이크 제거: 직전 값보다 8 kg 이상 뛰면 직전 값으로</li><li>중간값: 윈도우 3, 산발적 이상치를 걸러냄</li><li>이동평균: 윈도우 5, 유지 구간의 미세 진동을 다듬음</li><li>데드존: 1 kg 미만은 0으로 처리해, 손을 뗀 상태를 구분</li></ul></div><figure class="figure figure--wide figure--video"><div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/_I-ejlEAkNM" title="프로젝트 영상" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="video-url">영상 <a href="https://youtu.be/_I-ejlEAkNM">youtu.be/_I-ejlEAkNM</a></p></figure></div>
 <div class="contrib"><h3 class="contrib__title">스레드 분리</h3>
-<ul><li>메인에서 시리얼을 읽으면 읽기 지연이 프레임 드롭이 됨</li><li>잠금으로 보호한 최신값 하나만 읽고 큐는 쓰지 않음</li></ul></div>
+<ul><li>메인에서 시리얼을 읽으면 읽기 지연이 그대로 프레임 드롭으로 이어짐</li><li>잠금으로 보호한 최신값 하나만 읽고 큐는 쓰지 않음</li></ul></div>
 <div class="contrib"><h3 class="contrib__title">사용자별 캘리브레이션</h3>
 <p>로드셀은 개체마다 스케일이 다르고, 조립 상태에 따라 영점이 달라집니다.</p>
-<ul><li>첫 실행에서 영점 3초, 최대 악력 5초를 측정</li><li>calibration.json 에 남겨 다음 실행부터 재사용</li><li>측정한 최대 악력으로 그 사람 기준 난이도를 잡음</li></ul></div>
+<ul><li>첫 실행에서 영점 3초, 최대 악력 5초를 측정</li><li>calibration.json에 남겨 다음 실행부터 재사용</li><li>측정한 최대 악력을 기준으로 사용자별 난이도를 정함</li></ul></div>
 </section>
 <section class="detail-section" id="troubleshooting">
 <h2 class="detail-section__title">Troubleshooting</h2>
-<div class="ts-item"><h3 class="ts-item__title">진동이 울리면 오른손 센서가 끊김</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">진동 모터가 돌 때만 한쪽 로드셀 값이 사라짐</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">신호 간섭이 아니라 전류 부하. 모터를 아두이노 핀에서 직접 구동해, 센서 쪽 전원이 흔들림</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">NPN 트랜지스터로 모터 구동 회로를 분리. 모터는 켜고 끄기만 하고 세기는 조절하지 않음</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">양손 값이 함께 유지됨</dd></dl></div>
-<div class="ts-item"><h3 class="ts-item__title">소리가 밀리고 음이 바뀔 때 Pop Noise 발생</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">힘을 바꿔도 소리가 늦게 따라옴. 음이 바뀌는 순간 Pop Noise 발생</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">aplay 파이프에 데이터가 쌓여 지연 누적. 주파수를 바꾸면 파형이 끊김</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">청크 하나 재생 시간만큼 기다려 파이프를 비움. 위상을 누적해 파형을 이어 감</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">남은 지연은 하드웨어 버퍼뿐. Pop Noise 사라짐</dd></dl></div>
+<div class="ts-item"><h3 class="ts-item__title">진동이 울리면 오른손 센서가 끊김</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">진동 모터가 작동하는 동안에만 오른손 로드셀 값이 사라짐. 왼손 센서는 정상</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">신호 간섭이 아니라 전류 부하. 모터를 아두이노 핀에서 직접 구동해, 센서 쪽 전원이 흔들림</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">NPN 트랜지스터로 모터 구동 회로를 분리. 모터는 켜고 끄기만 하고 세기는 조절하지 않음</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">양손 값이 함께 유지됨</dd></dl></div>
+<div class="ts-item"><h3 class="ts-item__title">소리가 지연되고 음이 바뀔 때 Pop Noise 발생</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">악력 신디사이저에서 재생 시간이 길수록, 힘과 소리 사이의 시차가 커짐</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">aplay 파이프에 데이터가 쌓여 지연 누적. 주파수를 바꾸면 파형이 끊김</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">청크 하나 재생 시간만큼 기다려 파이프를 비움. 위상을 누적해 주파수가 바뀌어도 파형이 끊기지 않게 함</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">남은 지연은 하드웨어 버퍼뿐. Pop Noise 사라짐</dd></dl></div>
 </section>
 </article>
 <nav class="pager" aria-label="다른 프로젝트">

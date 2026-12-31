@@ -70,7 +70,7 @@
 </header>
 <section class="detail-section" id="impact">
 <h2 class="detail-section__title">Impact</h2>
-<ul class="impact-grid"><li class="impact-item"><span class="impact-item__num impact-item__num--text">선수마다 다른 교육량</span><span class="impact-item__label"><span class="impact-item__line">예측보다 기록이 오른 선수에게 교육을 더 줌</span><span class="impact-item__line">단계마다 주당 교육 3~15개</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">근거 없는 답 차단</span><span class="impact-item__label"><span class="impact-item__line">인용이 넘겨준 문서인지 서버가 확인</span><span class="impact-item__line">위험 질문 50개로 세 차례 점검</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">금지약물 판정</span><span class="impact-item__label"><span class="impact-item__line">금지 여부는 금지약물 DB가 판정</span><span class="impact-item__line">제품명으로 물어도 성분으로 찾아 판정</span></span></li></ul>
+<ul class="impact-grid"><li class="impact-item"><span class="impact-item__num impact-item__num--text">선수마다 다른 교육량</span><span class="impact-item__label"><span class="impact-item__line">예측보다 기록이 오른 선수에게 교육량을 늘림</span><span class="impact-item__line">단계마다 주당 교육 3~15개</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">근거 없는 답 차단</span><span class="impact-item__label"><span class="impact-item__line">모델의 인용이 서버가 넘긴 문서에서 나왔는지 확인</span><span class="impact-item__line">위험 질문 50개로 세 차례 점검</span></span></li><li class="impact-item"><span class="impact-item__num impact-item__num--text">금지약물 판정</span><span class="impact-item__label"><span class="impact-item__line">금지 여부는 금지약물 DB가 정함</span><span class="impact-item__line">제품명으로 물어도 성분으로 찾음</span></span></li></ul>
 </section>
 <section class="detail-section" id="background">
 <h2 class="detail-section__title">Background</h2>
@@ -78,17 +78,17 @@
 </section>
 <section class="detail-section" id="architecture">
 <h2 class="detail-section__title">Architecture</h2>
-<figure class="figure figure--wide"><img class="figure__img--arch" src="../../assets/img/anti-doping/doping-arch.svg" alt="도핑 예방 교육 시스템 구성도. 교육 배정은 관리자가 넣은 경기 기록과 연구진 예측 모델의 결과로 단계를 나눠 주간 교육과 퀴즈를 정한다. 질문 답변은 질문 점검, 금지약물 DB 판정, BM25 교육 검색을 거쳐 Claude API로 넘어가고, 서버가 인용을 검증한 뒤 AI 추측과 판정 카드를 붙여 선수에게 돌려준다." width="1500" height="740" loading="lazy"><figcaption class="figure__caption">시스템 구성</figcaption></figure>
+<figure class="figure figure--wide"><img class="figure__img--arch" src="../../assets/img/anti-doping/doping-arch.svg" alt="도핑 예방 교육 시스템 구성도. 교육 배정은 관리자가 넣은 경기 기록과 연구진 예측 모델의 결과로 단계를 나눠 주간 교육과 퀴즈를 정한다. 질문 답변은 질문 점검, 금지약물 DB 판정, BM25 교육 검색을 거쳐 Claude API로 넘어가고, 서버가 인용을 검증한 뒤 AI 추측과 판정 카드를 더해 선수에게 돌려준다." width="1500" height="740" loading="lazy"><figcaption class="figure__caption">시스템 구성</figcaption></figure>
 </section>
 <section class="detail-section" id="contributions">
 <h2 class="detail-section__title">Contributions</h2>
-<div class="contrib"><h3 class="contrib__title">기록 변화에 따라 다른 교육량</h3><p>모든 선수에게 같은 자료를 주던 교육을 선수마다 다르게 했습니다.<br>예측보다 기록이 크게 오른 선수일수록 교육과 불시 퀴즈가 늘어납니다.</p></div>
-<div class="contrib"><h3 class="contrib__title">근거 없는 답은 내보내지 않는 챗봇</h3><p>서버가 찾은 규정 문서만 모델에 넘깁니다.<br>모델은 답과 인용을 JSON으로 돌려주고, 인용이 맞지 않으면 서버가 답을 버립니다.<br>근거 없는 부분은 'AI 추측'으로 따로 보여 줍니다.</p></div>
-<div class="contrib"><h3 class="contrib__title">금지약물 DB 판정</h3><p>금지 여부는 WADA 금지목록으로 만든 DB가 판정하고, 모델은 설명만 합니다.<br>제품명은 심평원 약가마스터로 성분을 찾고, 이름이 같은 제품도 따로 판정합니다.</p><figure class="figure figure--wide"><img class="figure__img--screen" src="../../assets/img/anti-doping/doping-ask.png" alt="질문하기 화면. &quot;타이레놀 먹어도 돼?&quot;에 모델이 제품별 성분과 기준을 설명하고, 그 아래에 금지약물 DB의 판정 카드가 따로 붙는다. 타이레놀콜드-에스정의 슈도에페드린은 기준을 넘으면 금지, 아세트아미노펜 제품은 2026 금지목록에 없음으로 표시된다." width="1582" height="1285" loading="lazy"><figcaption class="figure__caption">실제 답변 화면. 모델의 설명 아래에 금지약물 DB의 제품별 판정이 따로 표시된다.</figcaption></figure></div>
+<div class="contrib"><h3 class="contrib__title">기록 변화에 따라 다른 교육량</h3><p>경기 기록을 연구진 모델의 예측과 비교해, 선수별 교육량을 정합니다.<br>예측보다 기록이 오른 폭이 클수록 교육과 퀴즈가 늘어납니다.</p></div>
+<div class="contrib"><h3 class="contrib__title">근거 없는 답은 내보내지 않는 챗봇</h3><p>서버가 찾은 규정 문서만 모델에 넘깁니다.<br>모델은 답과 인용을 JSON으로 돌려주고, 인용이 맞지 않으면 서버가 답을 폐기합니다.<br>근거 없는 부분은 'AI 추측'으로 따로 보여 줍니다.</p></div>
+<div class="contrib"><h3 class="contrib__title">금지약물 DB 판정</h3><p>금지 여부는 WADA 금지목록으로 만든 DB가 판정하고, 모델은 설명만 합니다.<br>제품명은 심평원 약가마스터로 성분을 찾고, 이름이 같아도 성분이 다르면 따로 판정합니다.</p><figure class="figure figure--wide"><img class="figure__img--screen" src="../../assets/img/anti-doping/doping-ask.png" alt="질문하기 화면. &quot;타이레놀 먹어도 돼?&quot;에 모델이 제품별 성분과 기준을 설명하고, 그 아래에 금지약물 DB의 판정 카드가 따로 표시된다. 타이레놀콜드-에스정의 슈도에페드린은 기준을 넘으면 금지, 아세트아미노펜 제품은 2026 금지목록에 없음으로 표시된다." width="1582" height="1285" loading="lazy"><figcaption class="figure__caption">실제 답변 화면. 이름이 같은 타이레놀 제품도 성분에 따라 판정이 다르다.</figcaption></figure></div>
 </section>
 <section class="detail-section" id="troubleshooting">
 <h2 class="detail-section__title">Troubleshooting</h2>
-<div class="ts-item"><h3 class="ts-item__title">금지목록 추출본이 원문보다 느슨함</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">WADA 2026 금지목록 자동 추출본에서 금지방법 M1~M3가 "조건부". 원문은 상시 금지</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">추출 결과를 원문과 맞춰 보는 단계가 없었음</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">첫 추출 414항목을 원문 PDF와 색인에 대조해 결함 28건 수정. 색인 표제어 518개 전수 조회</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">회귀 테스트 76개. 첫 추출본에 실행하면 36개가 실패해 결함을 실제로 잡는 것을 확인</dd></dl></div>
+<div class="ts-item"><h3 class="ts-item__title">금지목록 추출본이 원문보다 느슨함</h3><dl class="ts-item__rows"><dt class="ts-item__key">문제</dt><dd class="ts-item__val">WADA 2026 금지목록 자동 추출본에서 금지방법 M1~M3가 "조건부". 원문은 상시 금지</dd><dt class="ts-item__key">원인</dt><dd class="ts-item__val">추출 결과를 원문과 대조하는 단계가 없었음</dd><dt class="ts-item__key">해결</dt><dd class="ts-item__val">첫 추출 414항목을 원문 PDF와 색인에 대조해 결함 28건 수정. 색인 표제어 518개 전수 조회</dd><dt class="ts-item__key">결과</dt><dd class="ts-item__val">회귀 테스트 76개. 첫 추출본에 실행하면 36개가 실패해 결함을 실제로 잡는 것을 확인</dd></dl></div>
 </section>
 </article>
 <nav class="pager" aria-label="다른 프로젝트">

@@ -46,10 +46,10 @@
 <text x="852" y="97" font-size="12.5" fill="#999" font-weight="400">1.0</text>
 <text x="93" y="60" font-size="13.5" fill="#1a1a1a" font-weight="700">틱 간격</text>
 <text x="852" y="60" font-size="13.5" fill="#999" font-weight="700">볼륨</text>
-<text x="65" y="78" font-size="11.5" fill="#999" font-weight="400">짧을수록 긴박</text>
+<text x="140" y="78" font-size="11.5" fill="#999" font-weight="400" text-anchor="end">간격이 짧을수록 위험</text>
 <text x="781" y="80" font-size="12" fill="#888" font-weight="400">90~100%</text>
 <line x1="64" y1="410" x2="956" y2="410" stroke="#dcdcdc"/>
-<text x="64" y="438" font-size="14" fill="#333" font-weight="400">위험게이지를 <tspan font-weight="600">소리로 알린다.</tspan> 위험할수록 틱이 빨라지고 커진다.</text>
-<text x="64" y="462" font-size="14" fill="#666" font-weight="400">100%에 닿으면 그 스테이지의 최종 방해자만 깨어난다 (<tspan font-family="ui-monospace,Menlo,monospace">IDangerTarget</tspan> 구현체 4개 중 3개가 빌드에 포함).</text>
+<text x="64" y="438" font-size="14" fill="#333" font-weight="400">틱 간격 1.5→0.2초 (30~100%), 볼륨 0→1.0 (0~90%).</text>
+<text x="64" y="462" font-size="14" fill="#666" font-weight="400">100%가 되면 해당 스테이지의 최종 방해자가 작동한다.</text>
 <text x="417" y="506" font-size="14" fill="#1a1a1a" font-weight="400">위험게이지 — 틱 사운드 설계</text>
 </svg>

@@ -68,7 +68,7 @@
       </div>
       <div class="entry">
   <div class="line line--head"><span class="key">2026.03 ~</span><span class="val"><b>단국대학교 배리어프리 ICT기술 연구센터(ITRC)</b> ⁠·⁠ 학부연구생</span></div>
-  <div class="line"><span class="key"></span><span class="val val--sub">로봇 소프트웨어 개발, 영상인식 연구</span></div>
+  <div class="line"><span class="key"></span><span class="val val--sub">로봇 소프트웨어 개발, 휠체어 위치추정과 인식, 통합</span></div>
       </div>
       <div class="entry">
   <div class="line line--head"><span class="key">2026.08 ~ 2026.11</span><span class="val"><b>서울 마장중학교</b> ⁠·⁠ 방과후 지도 강사</span></div>
@@ -92,17 +92,17 @@
           <p class="item-title">SoNA (Social Norm-Aware Indoor Navigation Assistant) <span class="item-period">2025.12 ~</span></p>
           <p class="item-desc">사회적 규범 인식 기반 실내 자율 안내 로봇 시스템 (ITRC 과제)</p>
           <p class="item-tech">ROS2 Humble · Nav2 · AMCL · OCR-RCNN · Python · Arduino · Autodesk Fusion</p>
-          <ul class="item-impact"><li><b>4개의 상태</b>: LOCKED, READY, NAV, PAUSED 사이를 버튼과 음성으로만 전환</li><li><b>사회적 규범</b>: 사람의 방향을 탐지해 양보 및 추적, 엘리베이터 1층→5층 이동</li><li><b>결함 관리</b>: 직접 기록한 결함 239건을 원인 세 가지로 분류해 안전부터 처리</li><li><b>당사자 인터뷰</b>: 밀기 기능은 원치 않아 제거</li></ul>
+          <ul class="item-impact"><li><b>4개의 상태</b>: LOCKED, READY, NAV, PAUSED 사이를 버튼과 음성으로만 전환</li><li><b>사회적 규범</b>: 마주 오는 사람은 피하고 같은 방향 사람은 따라감, 엘리베이터 1층→5층 이동</li><li><b>결함 관리</b>: 직접 기록한 결함 246건을 원인 세 가지로 분류해 안전부터 처리</li><li><b>당사자 인터뷰</b>: 장애물 밀기 기능은 원치 않는다는 답을 듣고 제거</li></ul>
         </div>
         <div class="item">
           <p class="item-title">전동휠체어 자동 주차 시스템 <span class="item-period">2025.12 ~</span></p>
-          <p class="item-desc">휠체어가 스스로 트렁크까지 가는 자동 주차 시스템 (ITRC 과제 · 3인 팀 · 위치추정과 인식, 통합)</p>
+          <p class="item-desc">휠체어가 스스로 차량 트렁크까지 이동해 주차하고 출차하는 시스템 (ITRC 과제 · 3인 팀 · 위치추정과 인식, 통합)</p>
           <p class="item-tech">Python · YOLOv8 · OpenCV · SolvePnP · Jetson Nano · AgileX TRACER</p>
-          <ul class="item-impact"><li><b>카메라를 옮긴 재설계</b>: 먼 구간이 안 찍혀 차량 어라운드뷰 → 휠체어 탑재로 전면 개편</li><li><b>직접 구성한 데이터</b>: 실차 121장, 실물 크기 포스터 60장 라벨링, 차량 부위 6종을 따로 탐지</li><li><b>IMU로 회전 보정</b>: 캐스터 틀어짐을 읽을 센서가 없어, 회전속도를 맞춰 진동 제거</li><li><b>하드웨어 최적화</b>: 디코딩이 코어 하나를 91% 점유, 갱신 주기 분리로 4 → 15 FPS</li></ul>
+          <ul class="item-impact"><li><b>카메라를 옮긴 재설계</b>: 먼 구간이 카메라에 잡히지 않아 차량 어라운드뷰 → 휠체어 탑재</li><li><b>직접 구성한 데이터</b>: 실차 121장, 실물 크기 포스터 60장 라벨링, 차량 부위 6종을 따로 탐지</li><li><b>IMU로 회전 보정</b>: 캐스터 틀어짐을 읽을 센서가 없어, 자이로 회전속도를 목표값에 맞춰 좌우 진동 제거</li><li><b>하드웨어 최적화</b>: 디코딩이 코어 하나를 91% 점유, 카메라 15 fps, 화면 갱신 10 Hz로 나눠 4 → 15 FPS</li></ul>
         </div>
         <div class="item">
           <p class="item-title">악력 재활 훈련 시스템 <span class="item-period">2026.04 ~ 2026.07</span></p>
-          <p class="item-desc">악력으로 조작하는 재활 훈련 게임 (2인 팀 · 하드웨어 설계와 신호처리)</p>
+          <p class="item-desc">로드셀로 잰 악력을 입력으로 쓰는 재활 게임 3종과 신디사이저 (2인 팀 · 하드웨어 설계와 신호처리)</p>
         </div>
       </div>
 
@@ -112,23 +112,31 @@
           <p class="item-title">생성형 AI 기반 도핑 예방 교육 시스템 <span class="item-period">2026.09 ~</span></p>
           <p class="item-desc">역도 선수용 도핑 예방 교육 웹과 질문 챗봇 (연세대학교 운동생리학연구실)</p>
           <p class="item-tech">FastAPI · React · TypeScript · Claude API · BM25 · Docker</p>
-          <ul class="item-impact"><li><b>선수마다 다른 교육량</b>: 예측보다 기록이 오른 선수에게 주당 교육 3~15개를 배정</li><li><b>근거 없는 답 차단</b>: 인용이 넘겨준 문서인지 서버가 확인, 위험 질문 50개로 세 차례 점검</li><li><b>금지약물 판정</b>: 금지 여부는 금지약물 DB가 판정, 제품명으로 물어도 성분으로 찾음</li></ul>
+          <ul class="item-impact"><li><b>선수마다 다른 교육량</b>: 예측보다 기록이 오른 선수에게 주당 교육 3~15개를 배정</li><li><b>근거 없는 답 차단</b>: 모델의 인용이 서버가 넘긴 문서에서 나왔는지 확인, 위험 질문 50개로 세 차례 점검</li><li><b>금지약물 판정</b>: 금지 여부는 금지약물 DB가 판정, 제품명으로 물어도 성분으로 찾음</li></ul>
         </div>
         <div class="item">
           <p class="item-title">CAST (Carbon-Aware Spatio-Temporal Scheduling) <span class="item-period">2026.07 ~</span></p>
           <p class="item-desc">탄소가 적은 리전과 시각으로 작업을 옮기는 스케줄러 (4인 팀 · 리전 배정 로드밸런서)</p>
           <p class="item-tech">Python · SciPy (HiGHS) · NumPy · Pandas</p>
-          <ul class="item-impact"><li><b>배출 71.93% 감축</b>: 리전 상한과 마감 위반 0건, Azure VM 기록에서는 51.35%</li><li><b>매시간 다시 푸는 배정</b>: 대기 작업 전체의 리전과 시각을 하나의 선형 계획으로 결정</li><li><b>선행 정책 비교</b>: 1년치를 미리 아는 정책과 0.98%p 차이, 필요 용량은 17 대 129</li></ul>
+          <ul class="item-impact"><li><b>기준 대비 배출 71.93% 절감</b>: 기본 설정에서 상한 초과와 마감 위반 0건, Azure VM 기록에서는 51.35%</li><li><b>매시간 재최적화</b>: 대기 작업 전체의 리전과 시작 시각을 다시 정하고, 이번 시간에 시작할 작업만 확정</li><li><b>선행 정책 비교</b>: 탄소만 고려한 설정(α=1)에서 1년치를 미리 아는 정책과 절감률 차이 0.98%p, 한 리전 최대 동시 작업 수 17 대 129</li></ul>
         </div>
         <div class="item">
           <p class="item-title">마디(Madi) <span class="item-period">2026.10 ~</span></p>
           <p class="item-desc">관리자가 그린 배치도 위에서 바로 예약하는 연습실 플랫폼 (전신: 2025.03 연습실 예약 v1, FastAPI, 2인 팀 백엔드)</p>
           <p class="item-tech">Java 25 · Spring Boot 4.1 · PostgreSQL · Testcontainers · Docker</p>
-          <ul class="item-impact"><li><b>연습실 배치도</b>: 관리자가 그린 배치도 위에서 학생이 방을 골라 예약</li><li><b>동시 예약 검증</b>: 같은 방에 몰린 요청을 재현해 잠금 방식 4가지 비교, 한 건만 저장되는 방식 채택</li><li><b>설계 결정 기록</b>: 요구사항과 설계 결정을 코드보다 먼저 정리, 버린 대안도 이유와 함께 남김</li></ul>
+          <ul class="item-impact"><li><b>연습실 배치도</b>: 학생이 층별 배치도에서 방을 골라 예약</li><li><b>동시 예약 검증</b>: 같은 방에 몰린 요청을 재현해 잠금 방식 4가지 비교, 한 건만 저장되는 방식 채택</li><li><b>설계 결정 기록</b>: 요구사항과 설계 결정을 코드보다 먼저 정리, 버린 대안도 이유와 함께 남김</li></ul>
         </div>
         <div class="item">
           <p class="item-title">아티스트 홍보 웹사이트 <span class="item-period">2025.12 ~ 2026.05</span></p>
-          <p class="item-desc">FastAPI, React 풀스택. Alembic으로 스키마 이관, 템플릿 중복 정리 (2인 팀 · 백엔드)</p>
+          <p class="item-desc">음악 아티스트가 코드 없이 템플릿을 골라 자기 페이지를 만드는 웹사이트 (2인 팀 · 백엔드)</p>
+          <p class="item-tech">FastAPI · PostgreSQL · Alembic · React · Docker · pytest</p>
+          <ul class="item-impact"><li><b>스키마 이력 관리</b>: 서버 기동 때마다 운영 DB를 고치던 방식을 Alembic으로 전환, 운영에만 있던 ON DELETE CASCADE 27개를 모델에 명시</li><li><b>템플릿 중복 통합</b>: profile.py 라우터 898줄 → 271줄, 리팩터 전후 동작을 pytest 86건으로 확인</li></ul>
+        </div>
+        <div class="item">
+          <p class="item-title">STAGE (Sentence-wise Tone Adaptation Guided by Facial Expressions) <span class="item-period">2025.06 ~</span></p>
+          <p class="item-desc">대본을 쓰며 지은 표정으로 문장마다 감정을 정해 읽어 주는 음성 도구</p>
+          <p class="item-tech">Python · MediaPipe · CNN · HSEmotion · PSOLA · edge-tts · Qwen3-TTS</p>
+          <ul class="item-impact"><li><b>표정 태그 정확도 56.3%</b>: 배우 20명의 1,040클립, 글만 보는 방법의 상한은 30.8%</li><li><b>빈 태그 57.6% → 9.8%</b>: 문장 동안의 감정 확률을 합산하고 중립의 비중을 낮춤</li><li><b>재생까지 0.11~0.14초</b>: 쓰는 동안 문장별로 미리 합성</li></ul>
         </div>
         <div class="item">
           <p class="item-title">WGBS 유전체 분석 자동화 프로그램 <span class="item-period">2026.07 ~ 2026.08</span></p>
@@ -136,11 +144,7 @@
         </div>
         <div class="item">
           <p class="item-title">Kubernetes 클러스터 인프라 구축 <span class="item-period">2025.09 ~ 2025.12</span></p>
-          <p class="item-desc">CloudStack에 Terraform과 Ansible로 3노드 클러스터 구축, 공인 IP 하나를 포트 규약으로 분리</p>
-        </div>
-        <div class="item">
-          <p class="item-title">감정 기반 TTS 보컬 합성 시스템 <span class="item-period">2025.06 ~ 2025.12</span></p>
-          <p class="item-desc">웹캠 표정으로 문장마다 감정을 추정해 TTS 운율을 바꾸는 시스템 (학사학위논문)</p>
+          <p class="item-desc">CloudStack에 Terraform과 Ansible로 3노드 클러스터 구축, 공인 IP 하나를 서비스별 포트로 나눠 사용</p>
         </div>
       </div>
 
@@ -148,7 +152,7 @@
         <span class="group-tag">Game</span>
         <div class="item">
           <p class="item-title">DelRev <span class="item-period">2025.04 ~ 2026.01</span></p>
-          <p class="item-desc">위험을 소리로 알려 주는 3D 잠입 게임 (4인 팀 · 플레이어, 맵, 방해자 AI, 사운드)</p>
+          <p class="item-desc">위험을 소리로 알려 주는 3D 잠입 게임 (4인 팀 · 플레이어, 맵, 위험게이지, 방해자 AI, 사운드)</p>
         </div>
       </div>
 
@@ -156,11 +160,11 @@
         <span class="group-tag">Music Technology</span>
         <div class="item">
           <p class="item-title">게임 사운드팩 <span class="item-period">2024.01 ~ 2024.12</span></p>
-          <p class="item-desc">여섯 장르를 각각 설계해 상용 판매, 분류 체계와 파일명 규칙을 자동화 (QLAUDIO 프리랜서)</p>
+          <p class="item-desc">여섯 장르를 각각 설계해 상용 판매, 분류 체계를 정한 후 파일명 정리를 자동화 (QLAUDIO 프리랜서)</p>
         </div>
         <div class="item">
           <p class="item-title">국립국악원 국악 음원 규격화 및 아카이빙 <span class="item-period">2024</span></p>
-          <p class="item-desc">QLAUDIO 협업, 「조선 시리즈」 36종 국악 가상악기로 출시</p>
+          <p class="item-desc">QLAUDIO 협업, 조선 시리즈 36종 국악 가상악기로 출시</p>
         </div>
       </div>
 
